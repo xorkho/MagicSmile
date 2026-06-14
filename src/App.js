@@ -262,7 +262,7 @@ const locations = [
 export default function App() {
   const [scrolled, setScrolled] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
-  const [hovPkg, setHovPkg] = useState(null);
+  const [, setHovPkg] = useState(null);
   const [form, setForm] = useState({
     name: "",
     email: "",
